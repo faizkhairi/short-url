@@ -1,5 +1,7 @@
 # Short URL
 
+> **Archived (December 2026).** This was a learning project. The hosted demo has been taken down because its API had no authentication. The code stays here for reference.
+
 ![CI](https://github.com/faizkhairi/short-url/actions/workflows/ci.yml/badge.svg)
 
 A modern URL shortener with click analytics, QR code generation, and a real-time dashboard — built with Next.js 16, Prisma 7, and Neon PostgreSQL.
