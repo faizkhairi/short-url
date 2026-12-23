@@ -10,7 +10,7 @@
 
 ## Steps to Capture
 
-1. **Open the app**: https://short-url-livid-six.vercel.app
+1. **Open the app**: run it locally (`npm run dev`, then http://localhost:3000)
 
 2. **Create a few test URLs**:
    - Enter a URL (e.g., https://github.com/faizkhairi)
@@ -18,7 +18,7 @@
    - Repeat 2-3 times
 
 3. **Click on a short link** to generate some click data:
-   - Open the short URL in a new tab (e.g., https://short-url-livid-six.vercel.app/abc123)
+   - Open the short URL in a new tab (e.g., http://localhost:3000/abc123)
    - Click it from different devices/browsers if possible (to get device variety)
    - Visit 5-10 times to generate analytics data
 
